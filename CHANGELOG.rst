@@ -3,6 +3,13 @@
 Changelog
 =========
 
+Version 0.4.0 - 2026/03/28
+**************************
+
+* Added support for **Python 3.12** and **Python 3.13**;
+* Added support for **Django 6.0**;
+
+
 Version 0.3.0 - 2025/05/18
 **************************
 
